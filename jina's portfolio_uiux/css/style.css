@@ -1,0 +1,111 @@
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.logo-font {
+    font-family: 'Sunflower', sans-serif;
+}
+
+
+/* 네비게이션 영역 */
+.nav-link.active,
+.nav-link:hover {
+    color: rgb(90, 0, 123) !important;
+    font-weight: bold;
+}
+.navbar-brand img {
+    width: 40px;   /* 원하는 크기 */
+    height: auto;  /* 비율 유지 */
+}
+
+
+/* 메인 영역  */
+#about-chef {
+    background-color: #f8f9fa; /* 섹션 배경: 밝은 회색 */
+    border-radius: 15px; /* 섹션 모서리 둥글게 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 부드러운 그림자 */
+  }
+  #about-chef img {
+    border-radius: 15px; /* 이미지 모서리 둥글게 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 이미지 그림자 */
+  }
+  #about-chef h2 {
+    color: #343a40; /* 제목 색상 */
+  }
+  #about-chef h3 {
+    color: #8abcf2; /* 부제목 색상 */
+  }
+  #about-chef p {
+    color: #495057; /* 본문 텍스트 색상 */
+  }
+
+  
+/* 컨텍트 영역 */
+#about-chef {
+  background-color: #f8f9fa;
+  border-radius: 15px; /* 섹션 모서리 둥글게 */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 부드러운 그림자 */
+}
+#about-chef img {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 이미지 그림자 */
+}
+#about-chef h2 {
+  color: #343a40; /* 제목 색상 */
+}
+#about-chef h3 {
+  color: #007bff; /* 부제목 색상 */
+}
+#about-chef p {
+  color: #495057; /* 본문 텍스트 색상 */
+}
+
+/* 헤더 영역 */
+#headerCarousel img {
+    filter: grayscale(50%)
+}
+
+#headerCarousel:hover img {
+    filter: grayscale(0%)
+}
+
+.custom-height {
+    height: 600px; /* 원하는 높이로 설정 */
+    object-fit: cover; /* 이미지 비율을 무시하고 크기에 맞게 자르기 */
+  }
+
+
+/* 패션 영역 */
+
+.card-img-top {
+  width: 100%; /* 가로 길이를 100%로 설정하여 컨테이너를 꽉 채움 */
+  height: auto; /* 세로 길이에 맞게 자동 조정 */
+  object-fit: cover; /* 이미지 비율을 유지하며 크기 조정 */
+  transition: transform .7s ease-in-out; /* 이미지 변형 애니메이션 */
+}
+
+.card-img-top:hover {
+    transform: scale(1.1);
+}
+
+.banner {
+    background-image: url(/images/fashion_background2.png);
+    background-attachment: fixed;
+    background-size: cover;
+  }
+
+/* 프로필 바 영역 */
+.profile-bar{
+    background-color: #202020;
+}
+
+/* 풋터 영역 */
+footer .logo-font img {
+    width: 50px;   /* 원하는 크기로 변경 */
+    height: auto;
+}

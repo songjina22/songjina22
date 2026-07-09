@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>jina's portfolio</title>
+
+    <!-- 부트스트랩 cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- 부트스트랩 icon 링크 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <!-- 구글 웹폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gugi&family=Nanum+Brush+Script&family=Noto+Sans+KR&family=Sedan:ital@0;1&display=swap" rel="stylesheet">
+    
+    <!-- css스타일 파일 링크 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 네비게이션 영역 시작 -->
+    <nav class="navbar navbar-expand-md fixed-top bg-light">
+        <div class="container-fluid">
+            <a class="logo-font navbar-brand" href="index.html">
+                Jina's portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menubar"
+                aria-controls="menubar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menubar">
+                <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="portfolio.html">Portfolio</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- 네비게이션 영역 끝 -->
+
+
+    <!-- 헤더 영역 시작 -->
+    <header>
+        <div id="headerCarousel" class="mt-5 carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/main.jpg" class="d-block w-100 custom-height" alt="인테리어 사진">
+                    <div class="carousel-caption text-md-start">
+                        <h1 class="display-7 d-block  mb-0 ">Jina's Portfolio</h1>
+                        <p class="d-none d-sm-block">나의 열정과 경험을 담아낸 디지털 공간, 당신에게 저를 소개합니다.</p>
+                    </div>
+                </div>
+        </div>
+     </header>
+     <!-- 헤더 영역 끝 -->
+
+
+    <!-- 메인 섹션 시작 -->
+    <main class="container my-5">
+        <div class="row">
+        <!-- 프로필 바 섹션 시작-->
+        <section class="col-md-5 col-lg-3">
+            <div class="profile-bar text-white text-center my-3 p-4 rounded">
+                <img src="images/main1.jpg" alt="프로필 사진" class="img-fluid rounded-circle p-4">
+                <h2 class="fs-4 py-3">Song Jina</h2>
+                    <p>사용자 흐름을 고려해 화면을 구성하고,<br>
+                      프로젝트 경험을 서비스 관점에서 정리한 포트폴리오입니다.</p>
+            </div>
+
+            <!-- 자격사항 리스트 -->
+            <div class="card profile-bar text-white text-center">
+                <div class="card-header">
+                    <h3 class="fs-5 m-1">자격사항</h3>
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">SQLD 자격증</li>
+                    <li class="list-group-item">동아리 수료증</li>
+                    <li class="list-group-item">컴퓨터활용능력 2급</li>
+                </ul>
+            </div>
+
+            <!-- 프로젝트사항 리스트 -->
+            <div class="card profile-bar mt-3 text-white text-center">
+                <div class="card-header">
+                    <h3 class="fs-5 m-1">프로젝트 사항</h3>
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <p class="text-muted m-1">2025.10 ~ 2025.12</p>
+                        <p class="m-1 fw-bold">한국정보기술학회</p>
+                    </li>
+                    <li class="list-group-item">
+                        <p class="text-muted m-1">2026.03 ~ 2026.05</p>
+                        <p class="m-1 fw-bold">한국산업경영시스템학회</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- 프로필 바 섹션 끝 -->
+        <!-- 프로필 섹션 시작 -->
+            <section class="col-md-7 col-lg-9">
+                <div class="text-center pb-5">
+                    <h2 class="fs-1 fw-bold py-4">나의 성장 여정</h2>
+                    <p class="text-muted">학업과 프로젝트를 통해 쌓아온 자격사항과 주요 경험을 정리했습니다.</p>
+                </div>
+
+                <div class="nav nav-tabs" role="tablist">
+                    <button class="nav-link link-dark active" id="certificate-tab" data-bs-toggle="tab"
+                        data-bs-target="#certificate" type="button" role="tab" aria-controls="certificate"
+                        aria-selected="true">자격 사항</button>
+                    <button class="nav-link link-dark" id="experiences-tab" data-bs-toggle="tab"
+                        data-bs-target="#experiences" type="button" role="tab" aria-controls="experiences"
+                        aria-selected="false">경력 사항</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="certificate" role="tabpanel" aria-labelledby="certificate-tab"
+                        tabindex="0">
+                        <div class="m-5">
+                            <div class="d-flex align-items-center py-3">
+                                <img src="images/certificate1.png" alt="자격증1" class="rounded-5">
+                                <div class="ms-3">
+                                    <h3 class="fw-bold">SQLD 자격증 </h3>
+                                    <p class="text-muted">2024.09.20</p>
+                                </div>
+                            </div>
+                            <p>SQLD 자격증을 취득하며 관계형 데이터베이스의 기본 구조와 SQL 활용 능력을 학습했습니다.
+                            <br>데이터 조회, 조건 검색, 집계 등 분석 업무에 필요한 SQL 기초 역량을 갖추었습니다.</p>
+                        </div>
+                        <div class="m-5">
+                            <div class="d-flex align-items-center py-3">
+                                <img src="images/certificate2.jpg" alt="자격사항" class="rounded-5" style="width:120px; height:auto;">
+                                <div class="ms-3">
+                                    <h3 class="fw-bold">위아이티 운영진 수료증</h3>
+                                    <p class="text-muted">2024.09.07 ~ 2025.09.07</p>
+                                </div>
+                            </div>
+                            <p>위아이티 데이터 분석 동아리에서 운영진으로 활동하며 스터디 주제 선정, 커리큘럼 구성, 자료 준비 및 진행 관리를 담당했습니다.
+                                 팀원들이 일정에 맞춰 학습할 수 있도록 운영 과정을 체계적으로 관리했습니다.</p>
+                        </div>
+                        <div class="m-5">
+                            <div class="d-flex align-items-center py-3">
+                                <img src="images\컴활2급합격확인서_1.jpg" alt="자격사항" class="rounded-5" style="width:120px; height:auto;">
+                                <div class="ms-3">
+                                    <h3 class="fw-bold">컴퓨터활용능력 2급</h3>
+                                    <p class="text-muted">2026.04.21</p>
+                                </div>
+                            </div>
+                            <p>컴퓨터활용능력 2급 자격을 취득하며 Excel 기반 데이터 정리와 함수 활용 능력을 학습했습니다.
+                                 데이터 입력, 정렬, 필터링, 기본 함수 활용 등 실무 문서 작업에 필요한 역량을 갖추었습니다.</p>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="experiences" role="tabpanel" aria-labelledby="experiences-tab"
+                        tabindex="0">
+                        <div class="m-4 border-bottom">
+                            <p><b>[한국정보기술학회]</b> 머신러닝 기반 지역별 금융취약성(FVI) 예측 연구</p>
+                            <img src="images/project1_1.png" alt="프로젝트사항" width="180">
+                            <img src="images/project1_2.png" alt="프로젝트사항" width="200">
+                            <p class="text-muted">2025.10 ~ 2025.12</p>
+                            <p>전국 17개 시·도의 거시경제, 인구, 사회 지표를 수집하고 전처리하여 지역별 금융취약성 지수를 예측하는 프로젝트를 수행했습니다. 
+                            변수별 출처, 결측값, 단위, 방향성을 정리하고 RandomForest, XGBoost, LightGBM 모델을 비교하여 예측 성능을 검증했습니다.
+                            최종적으로 LightGBM 모델을 활용해 지역별 금융취약성 변화 추이를 분석하고 결과를 시각화했습니다.</p>
+                        </div>
+                        <div class="m-4 border-bottom">
+                            <p><b>[한국산업경영시스템학회]</b> AX시대 전환을 준비하는 산업공학의 전략과 역할</p>
+                            <p class="text-muted"></p>
+                            <img src="images/project2_1.png" alt="프로젝트사항" width="180">
+                            <img src="images/project2_2.png" alt="프로젝트사항" width="300">
+                            <p class="text-muted">2026.03 ~ 2026.05</p>
+                            <p>서울시와 대구시의 승강기 공공데이터를 활용해 유지보수 권역을 효율적으로 나누는 프로젝트를 수행했습니다. 
+                                승강기 고장 가능성과 유지보수 수요를 분석하고, 업체별 작업량 편차를 줄이기 위한 권역 배분 방안을 도출했습니다. 
+                                데이터를 기반으로 문제를 정의하고, 분석 결과를 실제 운영 효율 개선 관점에서 제안했습니다.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- 프로필 섹션 끝 -->
+        </div>
+    </main>
+    <!-- 메인 섹션 끝 -->
+
+<!-- 풋터 영역 시작 -->
+<footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+        <div class="row align-items-start">
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold my-3">Jina's Portfolio</h5>
+                <p class="text-white-50 mb-0">
+                    데이터 분석과 서비스 기획 경험을 정리한<br>
+                    개인 포트폴리오 웹사이트입니다.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold my-3">Menu</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="index.html" class="link-light text-decoration-none">Profile</a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="portfolio.html" class="link-light text-decoration-none">Portfolio</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold my-3">GitHub</h5>
+                <p class="text-white-50 mb-2">
+                    프로젝트 코드와 웹페이지를 확인할 수 있습니다.
+                </p>
+                <a href="여기에_깃허브_주소_넣기" target="_blank" class="link-light text-decoration-none">
+                    <i class="bi bi-github"></i> GitHub Repository
+                </a>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <p class="my-2 text-white-50">
+            <i class="bi bi-c-circle"></i> 2026 Song Jina. All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+<!-- 풋터 영역 끝 -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
